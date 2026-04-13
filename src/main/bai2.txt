@@ -1,0 +1,11 @@
+Viec lap lai doan code model.addAttribute("categories", ...) o ca 3 ham GET dang vi pham nguyen tac DRY (Don't Repeat Yourself). Nguyen tac nay yeu cau khong lap lai cung mot logic hoac cung mot du lieu o nhieu noi trong ma nguon.
+
+Trong bai nay, danh sach "Nhom mon an" la du lieu dung chung cho nhieu man hinh, nhung lai bi viet lap lai trong tung method cua controller. Dieu nay lam controller phinh to, kho doc va kho bao tri.
+
+Neu sau nay nha hang mo rong ra 20 trang giao dien deu can danh sach nay, rui ro bao tri se rat lon:
+- Moi lan them, xoa hoac sua mot nhom mon an, lap trinh vien phai cap nhat o rat nhieu noi.
+- De xay ra tinh trang sot code, sua o trang nay nhung quen sua o trang khac.
+- Du lieu dropdown giua cac man hinh co the khong dong bo, gay loi nghiep vu va trai nghiem nguoi dung khong nhat quan.
+- Tang chi phi bao tri, tang nguy co bug va lam giam chat luong thiet ke cua controller.
+
+Vi vay, danh sach categories nen duoc dua ve mot noi dung chung duy nhat de tat ca cac method co the tai su dung.
